@@ -109,7 +109,7 @@ cards.addEventListener(
 
 function openLightbox(card) {
   const photo = lightbox.querySelector("img");
-  const src = "images/" + card.dataset.tour + ".jpg";
+  const src = "images/" + card.dataset.tour + ".webp";
   if (!photo.src.endsWith(src)) {
     photo.classList.add("is-loading");
     photo.src = src;

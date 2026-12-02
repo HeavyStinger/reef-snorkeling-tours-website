@@ -3,17 +3,17 @@ const ENDPOINT = "https://api.web3forms.com/submit";
 const TIMEOUT = 15000;
 
 const ICONS = {
-  snorkeling: '<img src="images/logo.webp" alt="" width="253" height="298">',
+  snorkeling: '<img src="images/logo.webp" alt="" width="253" height="298" loading="lazy" decoding="async">',
   fishing: '<svg class="ico-fish" viewBox="0 0 80 50" aria-hidden="true"><path d="M72 26C66 14 46 10 28 24L8 12C12 20 12 32 8 40L28 28C46 42 66 38 72 26Z"/><path d="M42 13L50 4C56 4 58 9 58 15"/><path d="M44 37L50 46C56 46 58 42 58 37"/><path d="M60 17C54 22 54 30 60 35"/><path d="M65 20C61 24 61 29 65 33"/><circle cx="66" cy="23" r="1.6" fill="currentColor"/></svg>',
   spearfishing: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L18.5 5.5"/><path d="M20 4l-7 .8 6.2 6.2z"/><path d="M8.5 15.5l-3.5-.5M8.5 15.5l.5 3.5"/></svg>',
   "chartered-trips": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h18l-2.6 4.5H5.6z"/><path d="M12 16V4l6 9h-6M12 8L7 14h5"/></svg>',
 };
 
 const CATEGORIES = [
-  { id: "snorkeling", label: "Snorkeling", note: "Reef & manatees", img: "half-day-tour-sm.jpg" },
-  { id: "fishing", label: "Fishing", note: "Snapper trips", img: "fishing.jpg", pos: "50% 30%" },
-  { id: "spearfishing", label: "Spearfishing", note: "Lobster & conch", img: "half-day-spearfishing-sm.jpg" },
-  { id: "chartered-trips", label: "Chartered Trips", note: "Seats up to 14", img: "secret-beach-sm.jpg" },
+  { id: "snorkeling", label: "Snorkeling", note: "Reef & manatees", img: "half-day-tour-sm.webp" },
+  { id: "fishing", label: "Fishing", note: "Snapper trips", img: "fishing.webp", pos: "50% 30%" },
+  { id: "spearfishing", label: "Spearfishing", note: "Lobster & conch", img: "half-day-spearfishing-sm.webp" },
+  { id: "chartered-trips", label: "Chartered Trips", note: "Seats up to 14", img: "secret-beach-sm.webp" },
 ];
 
 const SWINGS = '<a href="https://share.google/VO3ABcIWY1SggvuIT" target="_blank" rel="noopener noreferrer">Swings</a>';
@@ -209,7 +209,7 @@ function icon(name) {
 function tripPhoto(item, big) {
   const position = item.pos ? ' style="object-position:' + item.pos + '"' : "";
   const file = item.img === "fishing" || big ? item.img : item.img + "-sm";
-  return '<img src="images/' + file + '.jpg" alt="" width="' + (item.img === "fishing" ? 840 : big ? 1800 : 640) + '" height="' + (item.img === "fishing" ? 1120 : big ? 1100 : 480) + '" loading="lazy" decoding="async"' + position + ">";
+  return '<img src="images/' + file + '.webp" alt="" width="' + (item.img === "fishing" ? 840 : big ? 1800 : 640) + '" height="' + (item.img === "fishing" ? 1120 : big ? 1100 : 480) + '" loading="lazy" decoding="async"' + position + ">";
 }
 
 function tripMeta(item) {

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://reefsnorkelingtours.com/sitemap.xml
+Sitemap: https://reefsnorkelingtours.bz/sitemap.xml
