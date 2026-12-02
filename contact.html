@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Contact Us | Reef Snorkeling Tours</title>
   <meta name="description" content="Ask a question or request a date for a snorkeling, fishing or chartered trip in Caye Caulker, Belize. We reply by email.">
   <meta name="keywords" content="snorkeling Caye Caulker, Belize snorkeling tours, Hol Chan Marine Reserve, Shark Ray Alley, Goff's Caye, night snorkeling, spearfishing Belize, fishing trips Caye Caulker, chartered trips Belize, Secret Beach, Caye Caulker tours, reef tours">
@@ -63,8 +63,8 @@
         "@id": "https://reefsnorkelingtours.com/#business",
         "name": "Reef Snorkeling Tours",
         "url": "https://reefsnorkelingtours.com/",
-        "telephone": "+501609353",
-        "email": "bookings@example.com",
+        "telephone": "+5016093531",
+        "email": "info@reefsnorkelingtours.bz",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Caye Caulker",
@@ -113,19 +113,21 @@
 </head>
 <body class="stick-foot">
 
+<a class="skip" href="#main">Skip to content</a>
+
 <div class="page">
   <header class="site-header">
-    <a class="logo" href="./"><img decoding="async" loading="lazy" src="images/logo.webp" alt="" width="253" height="298">Reef Snorkeling Tours</a>
+    <a class="logo" href="./" translate="no"><img decoding="async" src="images/logo.webp" alt="" width="253" height="298">Reef Snorkeling Tours</a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
       <svg class="icon line" viewBox="0 0 24 24"><path class="bars" d="M4 7h16M4 12h16M4 17h16"/><path class="x" d="M6 6l12 12M18 6 6 18"/></svg>
     </button>
     <div class="menu" id="menu">
-      <nav>
+      <nav aria-label="Main">
         <a href="./">Home</a>
         <a href="snorkeling.html">Snorkeling</a>
         <a href="fishing.html">Fishing</a>
         <a href="chartered-trips.html">Chartered Trips</a>
-        <a href="./#about">About</a>
+        <a href="about.html">About</a>
         <a href="contact.html" aria-current="page">Contact Us</a>
       </nav>
       <a class="btn btn-light" href="contact.html?tour=general">Book My Tour</a>
@@ -137,7 +139,7 @@
     <div class="marq fill"><span>BOOK A TOUR &bull; ASK US ANYTHING &bull; BOOK A TOUR &bull; ASK US ANYTHING &bull; BOOK A TOUR &bull; ASK US ANYTHING &bull; BOOK A TOUR &bull; ASK US ANYTHING &bull;&nbsp;</span></div>
   </div>
 
-  <main class="contact">
+  <main class="contact" id="main" tabindex="-1">
     <div class="contact-head">
       <h1>Contact us</h1>
       <p class="contact-intro">Book a tour or ask us anything. We reply by email.</p>
@@ -149,7 +151,7 @@
         <p class="stepper-count" aria-live="polite">Step <b data-now>1</b> of 4</p>
       </div>
 
-      <noscript><p class="alert">The booking form needs JavaScript. Email us at <a href="mailto:bookings@example.com">bookings@example.com</a> instead.</p></noscript>
+      <noscript><p class="alert">The booking form needs JavaScript. Email us at <a href="mailto:info@reefsnorkelingtours.bz">info@reefsnorkelingtours.bz</a> instead.</p></noscript>
 
       <form id="contact-form" novalidate>
         <section class="step" data-step="1" aria-labelledby="h-1">
@@ -219,16 +221,16 @@
               <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name" maxlength="80">
               <span class="status" aria-hidden="true"><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><svg class="bad" viewBox="0 0 24 24"><path d="M12 7v6M12 17h.01"/></svg></span>
             </div>
-            <p class="error" id="e-name" hidden></p>
+            <p class="error" id="e-name" role="alert" hidden></p>
           </div>
 
           <div class="field" data-field="email">
             <label for="f-email">Email</label>
             <div class="control">
-              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email" maxlength="120">
+              <input id="f-email" spellcheck="false" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="e-email" maxlength="120">
               <span class="status" aria-hidden="true"><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><svg class="bad" viewBox="0 0 24 24"><path d="M12 7v6M12 17h.01"/></svg></span>
             </div>
-            <p class="error" id="e-email" hidden></p>
+            <p class="error" id="e-email" role="alert" hidden></p>
           </div>
 
           <div class="field" data-field="phone">
@@ -242,7 +244,7 @@
               <input id="f-phone" name="phone" type="tel" autocomplete="tel-national" inputmode="tel" required aria-describedby="e-phone" maxlength="20">
               <span class="status" aria-hidden="true"><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><svg class="bad" viewBox="0 0 24 24"><path d="M12 7v6M12 17h.01"/></svg></span>
             </div>
-            <p class="error" id="e-phone" hidden></p>
+            <p class="error" id="e-phone" role="alert" hidden></p>
           </div>
 
           <div class="field" data-field="message">
@@ -251,7 +253,7 @@
               <textarea id="f-message" name="message" rows="5" required aria-describedby="e-message c-message" maxlength="1000"></textarea>
               <span class="status" aria-hidden="true"><svg class="ok" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><svg class="bad" viewBox="0 0 24 24"><path d="M12 7v6M12 17h.01"/></svg></span>
             </div>
-            <p class="error" id="e-message" hidden></p>
+            <p class="error" id="e-message" role="alert" hidden></p>
             <p class="count" id="c-message"><span data-count>0</span> / 1000</p>
           </div>
 
@@ -292,13 +294,14 @@
     </div>
 
     <address class="bento" aria-label="Other ways to reach us">
-      <a class="bt bt-email" href="mailto:bookings@example.com"><svg class="icon line" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="bt-text"><small>Email us</small><strong>bookings@example.com</strong></span></a>
-      <a class="bt bt-phone" href="tel:+501609353"><svg class="icon line" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="bt-text"><small>Call us</small><strong>+501 609353</strong></span></a>
+      <a class="bt bt-email" href="mailto:info@reefsnorkelingtours.bz"><svg class="icon line" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span class="bt-text"><small>Email us</small><strong>info@reefsnorkelingtours.bz</strong></span></a>
+      <a class="bt bt-phone" href="tel:+5016093531"><svg class="icon line" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span class="bt-text"><small>Call us</small><strong>+501 609 3531</strong></span></a>
       <a class="bt bt-loc" href="https://www.google.com/maps/search/?api=1&amp;query=Caye+Caulker%2C+Belize" target="_blank" rel="noopener"><svg class="icon line" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span class="bt-text"><small>Find us</small><strong>Caye Caulker, Belize</strong></span></a>
       <a class="bt bt-soc" href="https://www.facebook.com/reefsnorkelingtour/" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg><span class="bt-text"><small>Follow</small><strong>Facebook</strong></span></a>
       <a class="bt bt-soc" href="#" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg><span class="bt-text"><small>Follow</small><strong>Instagram</strong></span></a>
-      <a class="bt bt-soc" href="#" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg><span class="bt-text"><small>Chat</small><strong>WhatsApp</strong></span></a>
-      <a class="bt bt-soc" href="#" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 24 24"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg><span class="bt-text"><small>Reviews</small><strong>TripAdvisor</strong></span></a>
+      <a class="bt bt-soc" href="https://wa.me/5016093531" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg><span class="bt-text"><small>Chat</small><strong>WhatsApp</strong></span></a>
+      <a class="bt bt-soc" href="https://www.tripadvisor.com/Attraction_Review-g291963-d34836023-Reviews-Reef_Snorkeling_Tours-Caye_Caulker_Belize_Cayes.html" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 24 24"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg><span class="bt-text"><small>Reviews</small><strong>TripAdvisor</strong></span></a>
+      <a class="bt bt-soc" href="https://www.tiktok.com/@reef.snorkeling.t" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"/></svg><span class="bt-text"><small>Follow</small><strong>TikTok</strong></span></a>
     </address>
   </main>
 </div>
@@ -309,14 +312,15 @@
     <div class="foot-info">
       <ul class="social">
         <li><a href="https://www.facebook.com/reefsnorkelingtour/" aria-label="Facebook" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951"/></svg></a></li>
+        <li><a href="https://www.tiktok.com/@reef.snorkeling.t" aria-label="TikTok" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M9 0h1.98c.144.715.54 1.617 1.235 2.512C12.895 3.389 13.797 4 15 4v2c-1.753 0-3.07-.814-4-1.829V11a5 5 0 1 1-5-5v2a3 3 0 1 0 3 3z"/></svg></a></li>
         <li><a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/></svg></a></li>
-        <li><a href="#" aria-label="WhatsApp" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg></a></li>
-        <li><a href="#" aria-label="TripAdvisor" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 24 24"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg></a></li>
+        <li><a href="https://wa.me/5016093531" aria-label="WhatsApp" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg></a></li>
+        <li><a href="https://www.tripadvisor.com/Attraction_Review-g291963-d34836023-Reviews-Reef_Snorkeling_Tours-Caye_Caulker_Belize_Cayes.html" aria-label="TripAdvisor" target="_blank" rel="noopener"><svg class="icon fill" viewBox="0 0 24 24"><path d="M12.006 4.295c-2.67 0-5.338.784-7.645 2.353H0l1.963 2.135a5.997 5.997 0 0 0 4.04 10.43 5.976 5.976 0 0 0 4.075-1.6L12 19.705l1.922-2.09a5.972 5.972 0 0 0 4.072 1.598 6 6 0 0 0 6-5.998 5.982 5.982 0 0 0-1.957-4.432L24 6.648h-4.35a13.573 13.573 0 0 0-7.644-2.353zM12 6.255c1.531 0 3.063.303 4.504.903C13.943 8.138 12 10.43 12 13.1c0-2.671-1.942-4.962-4.504-5.942A11.72 11.72 0 0 1 12 6.256zM6.002 9.157a4.059 4.059 0 1 1 0 8.118 4.059 4.059 0 0 1 0-8.118zm11.992.002a4.057 4.057 0 1 1 .003 8.115 4.057 4.057 0 0 1-.003-8.115zm-11.992 1.93a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256zm11.992 0a2.128 2.128 0 0 0 0 4.256 2.128 2.128 0 0 0 0-4.256z"/></svg></a></li>
       </ul>
       <address>
         Caye Caulker, Belize<br>
-        <a href="mailto:bookings@example.com">bookings@example.com</a><br>
-        <a href="tel:+501609353">+501 609353</a>
+        <a href="mailto:info@reefsnorkelingtours.bz">info@reefsnorkelingtours.bz</a><br>
+        <a href="tel:+5016093531">+501 609 3531</a>
       </address>
     </div>
     <nav class="foot-cols" aria-label="Footer">
@@ -325,7 +329,7 @@
         <ul>
           <li><a href="./">Home</a></li>
           <li><a href="./#destinations">Destinations</a></li>
-          <li><a href="./#about">About</a></li>
+          <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
@@ -344,7 +348,7 @@
   <div class="foot-bottom">
     <p>Small boats, beautiful marine life and local guides on every trip.</p>
     <span>&copy; 2026 Reef Snorkeling Tours</span>
-    <span>Caye Caulker, Belize</span>
+    <span>Powered by <a href="https://ctechintl.com" target="_blank" rel="noopener">Ctech International</a></span>
   </div>
   <div class="sea" aria-hidden="true">
   <span class="fish " style="--y:14%;--w:3.6rem;--t:20s;--d:-4s;--x:12%"><svg viewBox="0 0 80 50"><use href="#i-fish"/></svg></span>

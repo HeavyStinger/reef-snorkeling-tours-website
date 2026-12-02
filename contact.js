@@ -58,23 +58,23 @@ const SWINGS_NOTE = ["food", "Add food and " + SWINGS + " cooks your catch for f
 
 const TRIPS = {
   snorkeling: [
-    { id: "half-day", name: "Half Day Tour", price: "$50 per person", short: "$50", terms: "Private trip: 4 to 14 guests. You can also join other guests.", img: "half-day-tour", hours: "3 hours", when: "", size: "", where: "Caye Caulker Marine Reserve", stops: ["Coral Garden", "Shark and Stingray Alley", "South Channel"], incl: [WATER, FRUIT, GEAR, PARK], know: [FEED] },
-    { id: "full-day", name: "Full Day Tour", price: "$100 per person", short: "$100", terms: "Private trip: 4 to 14 guests. You can also join other guests.", img: "full-day-tour", hours: "6 hours", when: "", size: "", where: "Hol Chan Marine Reserve", stops: ["Coral Garden", "Shark Ray Alley", "Hol Chan (main)", "Sunken Barge"], incl: [FOOD, WATER, FRUIT, GEAR, PARK], know: [FEED] },
-    { id: "night", name: "Night Snorkeling", price: "$65 per person", short: "$65", terms: "Private trip: 4 to 14 guests. You can also join other guests.", img: "night-snorkeling", hours: "2 hours", when: "5pm to 7pm", size: "", where: "South Channel", stops: ["One hour of preparation", "One hour snorkeling with lights"], incl: [WATER, ["bulb", "Underwater lights"], GEAR, ["ticket", "Entrance and park fee"]], know: [] },
-    { id: "goffs-caye", name: "Full Day Goff's Caye", price: "$200 per person", short: "$200", terms: "Private trip: 4 to 14 guests. You can also join other guests.", img: "goffs-caye-snorkeling", hours: "8 hours", when: "9am to 5pm", size: "", where: "Goff's Caye", stops: ["Manatee sighting", "Snorkel Goff's Caye", "Lunch", "Enjoy the island"], incl: [WATER, GEAR, FRUIT, FOOD, PARK], know: [] },
+    { id: "half-day", name: "Half Day Tour", price: "$50\u00a0per person", short: "$50", terms: "Private trip: 4\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "half-day-tour", hours: "3\u00a0hours", when: "", size: "", where: "Caye Caulker Marine Reserve", stops: ["Coral Garden", "Shark and Stingray Alley", "South Channel"], incl: [WATER, FRUIT, GEAR, PARK], know: [FEED] },
+    { id: "full-day", name: "Full Day Tour", price: "$100\u00a0per person", short: "$100", terms: "Private trip: 4\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "full-day-tour", hours: "6\u00a0hours", when: "", size: "", where: "Hol Chan Marine Reserve", stops: ["Coral Garden", "Shark Ray Alley", "Hol Chan (main)", "Sunken Barge"], incl: [FOOD, WATER, FRUIT, GEAR, PARK], know: [FEED] },
+    { id: "night", name: "Night Snorkeling", price: "$65\u00a0per person", short: "$65", terms: "Private trip: 4\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "night-snorkeling", hours: "2\u00a0hours", when: "5pm to\u00a07pm", size: "", where: "South Channel", stops: ["One hour of preparation", "One hour snorkeling with lights"], incl: [WATER, ["bulb", "Underwater lights"], GEAR, ["ticket", "Entrance and park fee"]], know: [] },
+    { id: "goffs-caye", name: "Full Day Goff's Caye", price: "$200\u00a0per person", short: "$200", terms: "Private trip: 4\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "goffs-caye-snorkeling", hours: "8\u00a0hours", when: "9am to\u00a05pm", size: "", where: "Goff's Caye", stops: ["Manatee sighting", "Snorkel Goff's Caye", "Lunch", "Enjoy the island"], incl: [WATER, GEAR, FRUIT, FOOD, PARK], know: [] },
   ],
   fishing: [
-    { id: "half-day", name: "Half Day Fishing", price: "$350 for 2 guests", short: "$350 for 2", terms: "Private boat for 2 to 6 guests. Each extra guest is $50.", img: "fishing", pos: "50% 30%", hours: "4 hours", when: "9am to 1pm", size: "2 to 6 guests", where: "Inside the reef", stops: ["Find where the fish bite", "Drop fishing for snapper"], incl: [WATER, FRUIT, ["fish", "Fishing equipment"], VESSEL], know: [["info", "Drop fishing, not trolling, focused on snapper."], SWINGS_NOTE] },
-    { id: "full-day", name: "Full Day Fishing", price: "$500 for 2 guests", short: "$500 for 2", terms: "Private boat for 2 to 6 guests. Each extra guest is $50.", img: "fishing", pos: "50% 80%", hours: "7 hours", when: "9am to 4pm", size: "2 to 6 guests", where: "Inside the reef", stops: ["Find where the fish bite", "Drop fishing for snapper"], incl: [WATER, FRUIT, ["fish", "Fishing equipment"], VESSEL], know: [["info", "Drop fishing, not trolling, focused on snapper."], SWINGS_NOTE] },
+    { id: "half-day", name: "Half Day Fishing", price: "$350 for\u00a02\u00a0guests", short: "$350 for\u00a02", terms: "Private boat for\u00a02\u00a0to\u00a06\u00a0guests. Each extra guest is $50.", img: "fishing", pos: "50% 30%", hours: "4\u00a0hours", when: "9am to\u00a01pm", size: "2\u00a0to\u00a06\u00a0guests", where: "Inside the reef", stops: ["Find where the fish bite", "Drop fishing for snapper"], incl: [WATER, FRUIT, ["fish", "Fishing equipment"], VESSEL], know: [["info", "Drop fishing, not trolling, focused on snapper."], SWINGS_NOTE] },
+    { id: "full-day", name: "Full Day Fishing", price: "$500 for\u00a02\u00a0guests", short: "$500 for\u00a02", terms: "Private boat for\u00a02\u00a0to\u00a06\u00a0guests. Each extra guest is $50.", img: "fishing", pos: "50% 80%", hours: "7\u00a0hours", when: "9am to\u00a04pm", size: "2\u00a0to\u00a06\u00a0guests", where: "Inside the reef", stops: ["Find where the fish bite", "Drop fishing for snapper"], incl: [WATER, FRUIT, ["fish", "Fishing equipment"], VESSEL], know: [["info", "Drop fishing, not trolling, focused on snapper."], SWINGS_NOTE] },
   ],
   spearfishing: [
-    { id: "half-day", name: "Half Day Spearfishing", price: "$125 per person", short: "$125", terms: "Private trip: 2 to 6 guests. You can also join other guests.", img: "half-day-spearfishing", hours: "4 hours", when: "9am to 1pm", size: "2 to 6 guests", where: "Caye Caulker reef", stops: ["Company lobster traps", "Shallow reef for conch", "Spearfishing zone"], incl: [WATER, FRUIT, ["spear", "Spearfishing equipment"], GEAR, VESSEL, ["food", "Fresh conch ceviche"]], know: [["star", "Catch lobster, conch and fish."]] },
-    { id: "full-day", name: "Full Day Spearfishing", price: "$150 per person", short: "$150", terms: "Private trip: 2 to 6 guests. You can also join other guests.", img: "full-day-spearfishing", hours: "7 hours", when: "9am to 4pm", size: "2 to 6 guests", where: "Caye Caulker reef", stops: ["Company lobster traps", "Shallow reef for conch", "Spearfishing zone"], incl: [WATER, FRUIT, ["spear", "Spearfishing equipment"], GEAR, VESSEL, ["food", "Fresh conch ceviche"]], know: [["star", "Catch lobster, conch and fish."]] },
+    { id: "half-day", name: "Half Day Spearfishing", price: "$125\u00a0per person", short: "$125", terms: "Private trip: 2\u00a0to\u00a06\u00a0guests. You can also join other guests.", img: "half-day-spearfishing", hours: "4\u00a0hours", when: "9am to\u00a01pm", size: "2\u00a0to\u00a06\u00a0guests", where: "Caye Caulker reef", stops: ["Company lobster traps", "Shallow reef for conch", "Spearfishing zone"], incl: [WATER, FRUIT, ["spear", "Spearfishing equipment"], GEAR, VESSEL, ["food", "Fresh conch ceviche"]], know: [["star", "Catch lobster, conch and fish."]] },
+    { id: "full-day", name: "Full Day Spearfishing", price: "$150\u00a0per person", short: "$150", terms: "Private trip: 2\u00a0to\u00a06\u00a0guests. You can also join other guests.", img: "full-day-spearfishing", hours: "7\u00a0hours", when: "9am to\u00a04pm", size: "2\u00a0to\u00a06\u00a0guests", where: "Caye Caulker reef", stops: ["Company lobster traps", "Shallow reef for conch", "Spearfishing zone"], incl: [WATER, FRUIT, ["spear", "Spearfishing equipment"], GEAR, VESSEL, ["food", "Fresh conch ceviche"]], know: [["star", "Catch lobster, conch and fish."]] },
   ],
   "chartered-trips": [
-    { id: "secret-beach", name: "Secret Beach", price: "$100 per person", short: "$100", terms: "Private trip: 4 to 14 guests. You can also join other guests.", img: "secret-beach", hours: "9am to 5pm", when: "", size: "Seats 14", where: "Secret Beach", stops: ["Board the shaded boat", "Secret Beach", "Rum punch and ceviche"], incl: [["drink", "Rum punch"], ["food", "Seasonal ceviche"], ["shade", "Shaded boat"], ["dry", "Dry storage"]], know: BEACH_NOTES },
-    { id: "goffs-caye", name: "Goff's Caye", price: "$200 per person", short: "$200", terms: "Private trip: 2 to 14 guests. You can also join other guests.", img: "goffs-caye-charter", hours: "9am to 5pm", when: "", size: "Seats 14", where: "Goff's Caye", stops: ["Board the shaded boat", "Goff's Caye", "Lunch and rum punch"], incl: [["food", "Lobster, chicken, fish or vegetarian"], ["drink", "Rum punch"], ["food", "Seasonal ceviche"], ["shade", "Shaded boat"], ["dry", "Dry storage"]], know: BEACH_NOTES },
-    { id: "miami-beach", name: "Miami Beach", price: "$100 per person", short: "$100", terms: "Private trip: 4 to 14 guests. You can also join other guests.", img: "miami-beach", hours: "9am to 5pm", when: "", size: "Seats 14", where: "Miami Beach", stops: ["Board the shaded boat", "Miami Beach", "Lunch and rum punch"], incl: [["food", "Lobster, chicken, fish or vegetarian"], ["drink", "Rum punch"], ["food", "Seasonal ceviche"], ["shade", "Shaded boat"], ["dry", "Dry storage"]], know: BEACH_NOTES },
+    { id: "secret-beach", name: "Secret Beach", price: "$100\u00a0per person", short: "$100", terms: "Private trip: 4\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "secret-beach", hours: "9am to\u00a05pm", when: "", size: "Seats 14", where: "Secret Beach", stops: ["Board the shaded boat", "Secret Beach", "Rum punch and ceviche"], incl: [["drink", "Rum punch"], ["food", "Seasonal ceviche"], ["shade", "Shaded boat"], ["dry", "Dry storage"]], know: BEACH_NOTES },
+    { id: "goffs-caye", name: "Goff's Caye", price: "$200\u00a0per person", short: "$200", terms: "Private trip: 2\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "goffs-caye-charter", hours: "9am to\u00a05pm", when: "", size: "Seats 14", where: "Goff's Caye", stops: ["Board the shaded boat", "Goff's Caye", "Lunch and rum punch"], incl: [["food", "Lobster, chicken, fish or vegetarian"], ["drink", "Rum punch"], ["food", "Seasonal ceviche"], ["shade", "Shaded boat"], ["dry", "Dry storage"]], know: BEACH_NOTES },
+    { id: "miami-beach", name: "Miami Beach", price: "$100\u00a0per person", short: "$100", terms: "Private trip: 4\u00a0to\u00a014\u00a0guests. You can also join other guests.", img: "miami-beach", hours: "9am to\u00a05pm", when: "", size: "Seats 14", where: "Miami Beach", stops: ["Board the shaded boat", "Miami Beach", "Lunch and rum punch"], incl: [["food", "Lobster, chicken, fish or vegetarian"], ["drink", "Rum punch"], ["food", "Seasonal ceviche"], ["shade", "Shaded boat"], ["dry", "Dry storage"]], know: BEACH_NOTES },
   ],
 };
 
@@ -489,8 +489,8 @@ function prepareDetails() {
   $("[data-title4]").textContent = booking ? "Almost there" : "Your message";
   $("[data-send-label]").textContent = booking ? "Send booking request" : "Send message";
   $("#f-message").placeholder = booking
-    ? "Preferred date, how many people, anything we should know"
-    : "How can we help?";
+    ? "Preferred date, how many people, anything we should know\u2026"
+    : "Tell us how we can help\u2026";
 }
 
 /* Navigation */
@@ -659,7 +659,7 @@ function fullPhone() {
 
 function syncCountry() {
   $("[data-cc-code]").textContent = dial();
-  fields.phone.input.placeholder = example();
+  fields.phone.input.placeholder = example() + "\u2026";
   if (fields.phone.touched) paintField("phone", false);
 }
 
@@ -812,7 +812,7 @@ form.addEventListener("submit", async function (event) {
     showAlert(
       error.name === "AbortError" || error.message === "Failed to fetch"
         ? "We could not reach the server. Check your connection and try again."
-        : "Something went wrong sending your message. Try again, or email bookings@example.com."
+        : "Something went wrong sending your message. Try again, or email info@reefsnorkelingtours.bz."
     );
   }
 });

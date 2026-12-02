@@ -5,6 +5,11 @@ function setMenu(open) {
   toggle.setAttribute("aria-expanded", open);
   toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
   document.body.classList.toggle("menu-open", open);
+  if (open) {
+    menu.querySelector("a").focus({ preventScroll: true });
+  } else if (menu.contains(document.activeElement)) {
+    toggle.focus({ preventScroll: true });
+  }
 }
 
 function splash() {
@@ -39,7 +44,22 @@ menu.addEventListener("click", function (event) {
 });
 
 document.addEventListener("keydown", function (event) {
-  if (event.key === "Escape") setMenu(false);
+  if (!document.body.classList.contains("menu-open")) return;
+  if (event.key === "Escape") {
+    setMenu(false);
+    toggle.focus({ preventScroll: true });
+  }
+  if (event.key !== "Tab") return;
+  const stops = [toggle, ...menu.querySelectorAll("a")];
+  const first = stops[0];
+  const last = stops[stops.length - 1];
+  if (event.shiftKey && document.activeElement === first) {
+    event.preventDefault();
+    last.focus();
+  } else if (!event.shiftKey && document.activeElement === last) {
+    event.preventDefault();
+    first.focus();
+  }
 });
 
 const hero = document.querySelector(".hero");
