@@ -148,7 +148,7 @@
     <div class="stepper" data-stepper>
       <div class="stepper-top" data-top>
         <div class="segs" data-dots aria-hidden="true"></div>
-        <p class="stepper-count" aria-live="polite">Step <b data-now>1</b> of 4</p>
+        <p class="stepper-count" aria-live="polite">Step <b data-now>1</b> of <span data-total>4</span></p>
       </div>
 
       <noscript><p class="alert">The booking form needs JavaScript. Email us at <a href="mailto:info@reefsnorkelingtours.bz">info@reefsnorkelingtours.bz</a> instead.</p></noscript>
@@ -259,6 +259,8 @@
 
           <input class="hp" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
 
+          <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
+
           <div class="alert" role="alert" data-alert hidden>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7v6M12 17h.01"/><circle cx="12" cy="12" r="9"/></svg>
             <p data-alert-text></p>
@@ -281,13 +283,21 @@
           <h2 id="h-5" tabindex="-1" data-done-title>Thank you!</h2>
           <p class="done-text" data-done-text></p>
           <ul class="recap" data-done-recap aria-label="What you sent"></ul>
-          <div class="sail" aria-hidden="true">
-            <svg class="sail-boat" viewBox="0 0 64 40"><path d="M6 28h52l-7 9H13z"/><path d="M32 28V4l16 20H32M32 12L18 26h14"/></svg>
-            <i></i>
-          </div>
           <div class="actions">
             <a class="btn btn-light" href="./">Back to home</a>
             <button class="btn btn-ghost" type="button" data-again>Send another</button>
+          </div>
+        </section>
+
+        <section class="step done fail" data-step="6" aria-labelledby="h-6" hidden>
+          <div class="seal" aria-hidden="true">
+            <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23"/><path d="M18 18l16 16M34 18L18 34" pathLength="40"/></svg>
+          </div>
+          <h2 id="h-6" tabindex="-1">That did not go through</h2>
+          <p class="done-text" data-fail-text></p>
+          <div class="actions">
+            <button class="btn btn-light" type="button" data-retry>Try again</button>
+            <a class="btn btn-ghost" href="mailto:info@reefsnorkelingtours.bz">Email us instead</a>
           </div>
         </section>
       </form>
@@ -362,5 +372,6 @@
 <script src="menu.js"></script>
 <script src="contact.js"></script>
 <script type="module" src="loading.js"></script>
+<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

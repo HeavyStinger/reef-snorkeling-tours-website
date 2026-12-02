@@ -1,4 +1,4 @@
-const ACCESS_KEY = "YOUR_WEB3FORMS_ACCESS_KEY";
+const ACCESS_KEY = "0c4b4e1c-4d0c-4ac4-9558-24aa27e79041";
 const ENDPOINT = "https://api.web3forms.com/submit";
 const TIMEOUT = 15000;
 
@@ -416,8 +416,10 @@ function renderTrips() {
 function renderRecap(host, upto) {
   const chips = [];
   chips.push([1, REASONS[state.reason]]);
-  if (upto >= 2 && category()) chips.push([2, category().label]);
-  if (upto >= 3 && trip()) chips.push([3, trip().name]);
+  if (!inquiry()) {
+    if (upto >= 2 && category()) chips.push([2, category().label]);
+    if (upto >= 3 && trip()) chips.push([3, trip().name]);
+  }
   host.innerHTML = chips.map(function (chip) {
     return host.hasAttribute("data-recap")
       ? '<li><button type="button" data-goto="' + chip[0] + '">' + chip[1] + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg><span class="visually-hidden">Change</span></button></li>'
@@ -425,8 +427,21 @@ function renderRecap(host, upto) {
   }).join("");
 }
 
+function inquiry() {
+  return state.reason === "inquiry";
+}
+
+function totalSteps() {
+  return inquiry() ? 2 : STEP_NAMES.length;
+}
+
+function stepNumber() {
+  const step = Math.min(state.step, 4);
+  return inquiry() && step === 4 ? 2 : step;
+}
+
 function renderDots() {
-  $("[data-dots]").innerHTML = STEP_NAMES.map(function () {
+  $("[data-dots]").innerHTML = Array.from({ length: totalSteps() }, function () {
     return "<i></i>";
   }).join("");
 }
@@ -450,11 +465,13 @@ function syncChoices() {
 }
 
 function paintProgress() {
-  const shown = Math.min(state.step, 4);
+  const shown = stepNumber();
+  if ($$("[data-dots] i").length !== totalSteps()) renderDots();
   $("[data-now]").textContent = shown;
+  $("[data-total]").textContent = totalSteps();
   $$("[data-dots] i").forEach(function (seg, index) {
-    seg.classList.toggle("is-done", index + 1 < state.step);
-    seg.classList.toggle("is-now", index + 1 === state.step);
+    seg.classList.toggle("is-done", index + 1 < shown);
+    seg.classList.toggle("is-now", index + 1 === shown);
   });
 }
 
@@ -511,11 +528,11 @@ function next() {
     nudge(panel);
     return;
   }
-  show(state.step + 1, "next");
+  show(inquiry() && state.step === 1 ? 4 : state.step + 1, "next");
 }
 
 function back() {
-  show(Math.max(1, state.step - 1), "back");
+  show(inquiry() && state.step === 4 ? 1 : Math.max(1, state.step - 1), "back");
 }
 
 function lock(on) {
@@ -765,12 +782,31 @@ async function send(payload) {
   }
 }
 
+function captchaBox() {
+  return $(".h-captcha");
+}
+
+function captchaToken() {
+  const field = form.querySelector('[name="h-captcha-response"]');
+  return field ? field.value : "";
+}
+
+function captchaReady() {
+  const box = captchaBox();
+  return !!box && !!box.querySelector("iframe");
+}
+
+function resetCaptcha() {
+  if (window.hcaptcha) window.hcaptcha.reset();
+}
+
 function payload() {
-  const picked = trip();
-  const label = category() ? category().label : "";
+  const picked = inquiry() ? null : trip();
+  const label = !inquiry() && category() ? category().label : "";
+  const topic = picked ? picked.name : label;
   return {
     access_key: ACCESS_KEY,
-    subject: REASONS[state.reason] + ": " + (picked ? picked.name : label) + " from " + fields.name.input.value.trim(),
+    subject: REASONS[state.reason] + (topic ? ": " + topic : "") + " from " + fields.name.input.value.trim(),
     from_name: "Reef Snorkeling Tours website",
     name: fields.name.input.value.trim(),
     email: fields.email.input.value.trim(),
@@ -782,6 +818,7 @@ function payload() {
     trip: picked ? picked.name : "",
     trip_price: picked && picked.price ? picked.price : "",
     botcheck: "",
+    "h-captcha-response": captchaToken(),
   };
 }
 
@@ -801,20 +838,34 @@ form.addEventListener("submit", async function (event) {
     finish();
     return;
   }
+  if (captchaReady() && !captchaToken()) {
+    showAlert("Please tick the box to show you are not a robot, then send again.");
+    return;
+  }
   setLoading(true);
   try {
     await send(payload());
     setLoading(false);
+    resetCaptcha();
     finish();
   } catch (error) {
     setLoading(false);
-    $(".send").focus();
-    showAlert(
-      error.name === "AbortError" || error.message === "Failed to fetch"
-        ? "We could not reach the server. Check your connection and try again."
-        : "Something went wrong sending your message. Try again, or email info@reefsnorkelingtours.bz."
-    );
+    resetCaptcha();
+    fail(error);
   }
+});
+
+function fail(error) {
+  const offline = error.name === "AbortError" || error.message === "Failed to fetch";
+  $("[data-fail-text]").textContent = offline
+    ? "We could not reach the server, so your message was not sent. Check your connection and try again."
+    : "Something went wrong and your message was not sent. Try again, or email us at info@reefsnorkelingtours.bz.";
+  show(6, "next");
+}
+
+$("[data-retry]").addEventListener("click", function () {
+  hideAlert();
+  show(4, "back");
 });
 
 function finish() {
